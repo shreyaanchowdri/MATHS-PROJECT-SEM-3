@@ -1,0 +1,5 @@
+,Relative_Error_Percent,Relative_Error_Percent,PSNR_dB,PSNR_dB,Compression_Ratio,Compression_Ratio,Storage_Reduction_Percent,Storage_Reduction_Percent,Decomposition_Time,Decomposition_Time,Reconstruction_Time,Reconstruction_Time
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Method,,,,,,,,,,,,
+HOSVD,5.992905,3.3023198,32.046833,4.220821,4.349734513274337,0.0,77.01009114583334,0.0,0.0124970486667371,0.0013580440593190786,0.0002584406667544196,5.7771136591548076e-05
+ST-HOSVD,5.911798,3.2643054,32.169437,4.222627,4.349734513274337,0.0,77.01009114583334,0.0,0.008197231666720957,0.0010430388729828974,0.00028572666673426283,4.9535469780155605e-05

@@ -1,0 +1,20 @@
+[
+    {
+        "Method": "HOSVD + SVM",
+        "Accuracy": 52.83333333333333,
+        "Precision": 51.16742367244343,
+        "Recall": 52.40677210076815,
+        "F1_Score": 50.78414338546801,
+        "SVM_Training_Time": 1040.5525597000014,
+        "Prediction_Time": 0.01998059999823454
+    },
+    {
+        "Method": "ST-HOSVD + SVM",
+        "Accuracy": 52.43333333333333,
+        "Precision": 50.652183623426225,
+        "Recall": 51.99951026208699,
+        "F1_Score": 50.358803930575405,
+        "SVM_Training_Time": 1024.0709511000023,
+        "Prediction_Time": 0.02962140000090585
+    }
+]

@@ -1,0 +1,37 @@
+{
+    "HOSVD": {
+        "Relative_Error_Percent_mean": 5.992905139923096,
+        "Relative_Error_Percent_std": 3.3023197650909424,
+        "PSNR_dB_mean": 32.04683303833008,
+        "PSNR_dB_std": 4.220820903778076,
+        "Compression_Ratio_mean": 4.349734513274336,
+        "Compression_Ratio_std": 8.896624281196235e-16,
+        "Storage_Reduction_Percent_mean": 77.01009114583336,
+        "Storage_Reduction_Percent_std": 1.4234598849913976e-14,
+        "Decomposition_Time_mean": 0.0124970486667371,
+        "Decomposition_Time_std": 0.001358044059319079,
+        "Reconstruction_Time_mean": 0.0002584406667544196,
+        "Reconstruction_Time_std": 5.7771136591548056e-05
+    },
+    "ST-HOSVD": {
+        "Relative_Error_Percent_mean": 5.911798000335693,
+        "Relative_Error_Percent_std": 3.264305353164673,
+        "PSNR_dB_mean": 32.16943359375,
+        "PSNR_dB_std": 4.22262716293335,
+        "Compression_Ratio_mean": 4.349734513274336,
+        "Compression_Ratio_std": 8.896624281196235e-16,
+        "Storage_Reduction_Percent_mean": 77.01009114583336,
+        "Storage_Reduction_Percent_std": 1.4234598849913976e-14,
+        "Decomposition_Time_mean": 0.008197231666720957,
+        "Decomposition_Time_std": 0.0010430388729828976,
+        "Reconstruction_Time_mean": 0.00028572666673426283,
+        "Reconstruction_Time_std": 4.9535469780155605e-05
+    },
+    "Total_Images": 300,
+    "Ranks": [
+        16,
+        16,
+        3
+    ],
+    "Total_Execution_Time": 6.9611236000018835
+}

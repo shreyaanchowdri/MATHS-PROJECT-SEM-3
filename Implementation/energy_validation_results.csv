@@ -1,0 +1,4 @@
+Energy_Threshold,Selected_Ranks,Actual_Reconstruction_Error,Storage_Reduction,Compressed_Storage
+90.0,"(np.int64(1), np.int64(1), np.int64(1))",17.234568,98.92578125,528
+95.0,"(np.int64(1), np.int64(1), np.int64(1))",17.234568,98.92578125,528
+99.0,"(np.int64(3), np.int64(3), np.int64(1))",9.785948,96.77734375,1584

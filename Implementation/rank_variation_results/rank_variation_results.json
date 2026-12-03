@@ -1,0 +1,102 @@
+[
+    {
+        "Method": "HOSVD",
+        "Rank": "(8, 8, 3)",
+        "Mean_Error_Percent": 11.768558502197266,
+        "Mean_PSNR_dB": 25.86956787109375,
+        "Compression_Ratio": 10.031020408163267,
+        "Storage_Reduction_Percent": 90.03092447916664,
+        "Mean_Decomposition_Time": 0.012313963651657104,
+        "Mean_Reconstruction_Time": 0.0001616083780924479
+    },
+    {
+        "Method": "ST-HOSVD",
+        "Rank": "(8, 8, 3)",
+        "Mean_Error_Percent": 11.66154670715332,
+        "Mean_PSNR_dB": 25.955799102783203,
+        "Compression_Ratio": 10.031020408163267,
+        "Storage_Reduction_Percent": 90.03092447916664,
+        "Mean_Decomposition_Time": 0.0066208186149597165,
+        "Mean_Reconstruction_Time": 0.00016962854067484537
+    },
+    {
+        "Method": "HOSVD",
+        "Rank": "(12, 12, 3)",
+        "Mean_Error_Percent": 9.142626762390137,
+        "Mean_PSNR_dB": 28.199655532836914,
+        "Compression_Ratio": 6.215477996965099,
+        "Storage_Reduction_Percent": 83.9111328125,
+        "Mean_Decomposition_Time": 0.012437920014063518,
+        "Mean_Reconstruction_Time": 0.0001623991330464681
+    },
+    {
+        "Method": "ST-HOSVD",
+        "Rank": "(12, 12, 3)",
+        "Mean_Error_Percent": 9.044648170471191,
+        "Mean_PSNR_dB": 28.301830291748047,
+        "Compression_Ratio": 6.215477996965099,
+        "Storage_Reduction_Percent": 83.9111328125,
+        "Mean_Decomposition_Time": 0.007694958686828613,
+        "Mean_Reconstruction_Time": 0.00018972190221150717
+    },
+    {
+        "Method": "HOSVD",
+        "Rank": "(16, 16, 3)",
+        "Mean_Error_Percent": 7.324152946472168,
+        "Mean_PSNR_dB": 30.248458862304688,
+        "Compression_Ratio": 4.349734513274335,
+        "Storage_Reduction_Percent": 77.01009114583336,
+        "Mean_Decomposition_Time": 0.012407254536946615,
+        "Mean_Reconstruction_Time": 0.00016878310839335125
+    },
+    {
+        "Method": "ST-HOSVD",
+        "Rank": "(16, 16, 3)",
+        "Mean_Error_Percent": 7.230761528015137,
+        "Mean_PSNR_dB": 30.369203567504883,
+        "Compression_Ratio": 4.349734513274335,
+        "Storage_Reduction_Percent": 77.01009114583336,
+        "Mean_Decomposition_Time": 0.008088117996851604,
+        "Mean_Reconstruction_Time": 0.0001980580488840739
+    },
+    {
+        "Method": "HOSVD",
+        "Rank": "(24, 24, 3)",
+        "Mean_Error_Percent": 4.853414058685303,
+        "Mean_PSNR_dB": 34.06079864501953,
+        "Compression_Ratio": 2.555208983156582,
+        "Storage_Reduction_Percent": 60.8642578125,
+        "Mean_Decomposition_Time": 0.012698304971059164,
+        "Mean_Reconstruction_Time": 0.00019173240661621093
+    },
+    {
+        "Method": "ST-HOSVD",
+        "Rank": "(24, 24, 3)",
+        "Mean_Error_Percent": 4.776751518249512,
+        "Mean_PSNR_dB": 34.2081184387207,
+        "Compression_Ratio": 2.555208983156582,
+        "Storage_Reduction_Percent": 60.8642578125,
+        "Mean_Decomposition_Time": 0.00926427404085795,
+        "Mean_Reconstruction_Time": 0.00021233137448628742
+    },
+    {
+        "Method": "HOSVD",
+        "Rank": "(32, 32, 3)",
+        "Mean_Error_Percent": 3.216503620147705,
+        "Mean_PSNR_dB": 37.880455017089844,
+        "Compression_Ratio": 1.7121359899679538,
+        "Storage_Reduction_Percent": 41.59342447916667,
+        "Mean_Decomposition_Time": 0.012257139205932617,
+        "Mean_Reconstruction_Time": 0.00020035115877787272
+    },
+    {
+        "Method": "ST-HOSVD",
+        "Rank": "(32, 32, 3)",
+        "Mean_Error_Percent": 3.160844326019287,
+        "Mean_PSNR_dB": 38.039878845214844,
+        "Compression_Ratio": 1.7121359899679538,
+        "Storage_Reduction_Percent": 41.59342447916667,
+        "Mean_Decomposition_Time": 0.009520774761835734,
+        "Mean_Reconstruction_Time": 0.00022728053728739421
+    }
+]
